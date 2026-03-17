@@ -1,4 +1,4 @@
-class UC4_OOPS_Banner_ArrayLoop {
+class UC4 {
     public static void main(String[] args) {
         String[] banner = new String[7];
         banner[0] = String.join(" ", "*****", "*****", "*****", "*****");
